@@ -1,0 +1,8 @@
+Problem: Amazon KDP requires precise cover dimensions with bleed margins, but spine width calculation depends on paper type and page count—manual math is error-prone and time-consuming for indie authors. Example: A 300-page book with 60# white paper has a spine width of ~0.33", but miscounting pages or choosing wrong paper type causes misaligned spines and rejected prints.
+Who: Indie authors publishing KDP paperbacks who need accurate cover templates (like Dylan Asdale publishing "The Massive AI Manual").
+Today: Authors manually calculate spine width using KDP's PDF templates or external calculators, then painstakingly measure and arrange layers in design tools—causing misaligned spines, wasted print runs, and rejected manuscripts due to incorrect bleed (e.g., a 300-page book on KDP Create space with 60# paper miscalculated by 2mm, resulting in a $24.99 print loss).
+Alternatives:
+1. KDP's free PDF cover templates—they require downloading, opening in design software, and manual dimension extraction; no automated pixel math.
+2. KDP Spine Width Calculator (online web tools)—require internet, inject ads, and lack bleed margin customization.
+Why this wins: Instant CLI calculation with bleed margins (0.125" standard) and cover canvas dimensions; outputs JSON and CLI summaries; works offline with paper-type lookup tables; zero secrets or API keys; designed for authors who value clear, step-by-step guidance.
+VERDICT: BUILD
